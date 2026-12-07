@@ -3,7 +3,7 @@
 A snowboarding game in a single HTML file. Santa rides 3 km from the start hut down to the village on Christmas Eve:
 carve, jump, spin and grab, pick up presents, survive the tree run and the cliff, and reach the lights before midnight.
 
-**Play it:** download `santa-shreds.html` and open it in Google Chrome. No install, no server, no network: the whole game,
+**Play it:** open https://rjlever-12.github.io/santa-shreds/santa-shreds.html in Google Chrome, or download `santa-shreds.html` and open it locally. No install, no server, no network: the whole game,
 its 3D world, music and sound effects live in that one file (3.9 MB). Click once or press a key to enable sound.
 
 ## Controls
@@ -37,4 +37,4 @@ modules, 14 hours wall clock. Numbers and per-file authorship are in the project
 - Older snow tracks are lost if the browser resets the graphics context.
 
 ## Credits and licence
-Sound clips from Freesound under CC0 and CC BY 3.0; see [CREDITS.md](CREDITS.md). Licence for the game itself: _to be chosen by the author_.
+Sound clips from Freesound under CC0 and CC BY 3.0; see [CREDITS.md](CREDITS.md). The game itself is released under the MIT licence ([LICENSE](LICENSE)). Play it online: https://rjlever-12.github.io/santa-shreds/santa-shreds.html
